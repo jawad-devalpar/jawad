@@ -1,0 +1,284 @@
+body{
+  margin: 0px;
+  font-family: arial;
+  border:border-box;
+
+}
+.navbar{
+  background-color: black;
+  width: 100%;
+  height: 60px;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+/* box 1 */
+.nav-logo{
+  height: 50px;
+  width: 100px;
+}
+.logo{
+  background-image: url(amazon_logo.png);
+  height: 50px;
+  width: 100%;
+  background-size: cover;
+}
+/* box 2 */
+.nav-address{
+  height: 50px;
+  width: 100px;
+  margin-left: 10px;
+margin-top: -10px;
+align-items: center;
+}
+.add-firest{
+  margin-bottom: 0px;
+  margin-top: 10px;
+  margin-left: 10px;
+  margin-top: 12px;
+}
+.add-second{
+  margin-top: -20px;
+margin-left: 18px;
+}
+
+.add-icon{
+ display: flex;
+}
+.nav-address i{
+  margin-left: 1px;
+  margin-top: -10px;
+  
+}
+.border{
+  border: 1.5px solid transparent;
+}
+.border:hover{
+  border: 1.5px solid rgb(255, 249, 249);
+}
+/* box 3 */
+.nav-select:hover{
+  border: 2px solid orange;
+  border-radius: 10px;
+}
+.nav-select{
+  display: flex;
+}
+.add-select{
+  height:35px;
+  width: 100%px;
+  font-size: 1.2rem;
+ border-top-left-radius: 5px;
+border-bottom-left-radius: 5px;
+align-items: center;
+border: none;
+background-color:#D6D6D6 ;
+}
+.add-input{
+  width: 800px;
+  font-size: 1rem;
+  border: none;
+}
+.search-icon{
+  width:40px;
+  background-color: darkorange;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  font-size: 1.2rem;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border: none;
+}
+/* box 4 */
+span{
+  font-size:0.75rem ;
+
+}
+.add-accounet{
+  font-weight: 700;
+  margin-top: -15px;
+  margin-bottom: 0px;
+}
+/* box 6 */
+.nav-cart {
+font-size:1.5rem;
+}
+.nav-cart i{
+  font-size: 1.5rem;
+
+}
+/*        PENAL                    */
+.nav-penal{
+  background-color:#222f3d;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.penal-option{
+
+display: flex;
+
+color: white;
+align-items: center;
+width: 85%;
+}
+.penal-option p{
+  margin-left: 20px;
+}
+.penal-detail{
+  color: rgb(4, 64, 245);
+
+}
+.penal-all{
+  color: white;
+}
+.border{
+  border: 2px solid transparent;
+}
+.border:hover{
+  border: 2px solid white;
+}
+/* hero */
+.nav-hero{
+ background-image: url(hero_image.jpg);
+ height: 300px;
+ background-size:cover; 
+ 
+ display: flex;
+ justify-content: center;
+ align-items: flex-end;
+}
+.hero-massage{
+  background-color: aliceblue;
+  height: 40px;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  width: 80%;
+  justify-content: center;
+  margin-bottom: 25px;
+ 
+}
+.hero-massage a{
+  color: #007185;
+}
+/* shop sectaion */
+.shop-sectaion{
+  display: flex;
+flex-wrap: wrap;
+
+  justify-content: space-evenly;
+  background:linear-gradient(to right, rgb(3, 87, 161),rgb(168, 193, 168));
+
+}
+.box
+{
+  height: 300px;
+background-color: aliceblue;
+  width: 100%;
+  margin-top: 5px;
+  
+  
+
+}
+.box-img{
+  height: 200px;
+margin-top: 10px;
+margin-bottom: 10px;
+background-size: cover;
+} 
+.box-contect{
+  margin-left:1rem;
+  margin-right:1rem;
+  
+}
+.box-contect h2{
+  margin-bottom: 0px
+}
+.box-contect p{
+  color:#007185 ;
+}
+.footer:hover{
+ background-color:#6e7074 ;
+}
+.footer{
+  background-color:#3f475A ;
+  color: white;
+  height: 45px;
+  margin-top: 10px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+.footer-penal1{
+ font-size:0.85rem;
+}
+.footer2{
+  height: 350px;
+  background-color:black ;
+  color: aliceblue;
+  display: flex;
+  justify-content: space-evenly;
+}
+.footer2 ul a{
+  display: block;
+  font-size: 0.85rem;
+  color:#dddddd ;
+  margin-top: 10px;
+}
+.footer3:hover{
+  background-color:#30374a;
+}
+.footer3{
+  height: 60px;
+  width: 100%;
+  background-color: #3f475A;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  border-top: 0.5px solid white;
+}
+
+
+.fot-logo{
+ 
+  background-image: url(amazon_logo.png);
+  width: 100px;
+  height: 50px;
+  background-size: cover;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+
+}
+.last-massage{
+  background-color:#222f3d;
+  color: aliceblue;
+  height: 60px;
+  width: 100%;
+  justify-content: center;
+
+}
+.last-footer{
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  display: flex;
+  
+}
+.last-footer a{
+  margin-left: 20px;
+ margin-top: 10px;
+}
+.end-massage p{
+  text-align: center;
+  align-items: center;
+  margin-top:0px ;
+}
